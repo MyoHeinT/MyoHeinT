@@ -60,7 +60,7 @@ I’m a New York City-based **B.S. in Software Engineering** student at **Wester
 - **UI/UX Design:** Designing intuitive, accessible interfaces for managing connected IoT hardware inside the LetHan app.
 
 #### 🛡️ [**Peace Ray Security Services**](https://www.peaceraysecurity.com/en) — *Fullstack Web Deployment*
-- * **[Peace Ray Security Services](https://www.peaceraysecurity.com/en):** Developed and deployed a bilingual (English/Myanmar) corporate website on a custom domain using **HTML5**, **CSS3**, **Bootstrap**, **JavaScript**, and **Adobe CS6**.
+- Developed and deployed a bilingual (English/Myanmar) corporate website on a custom domain using **HTML5**, **CSS3**, **Bootstrap**, **JavaScript**, and **Adobe CS6**.
 
 #### 🍽️ [**Restaurant Web Application**](https://github.com/MyoHeinT/Restaurant) — *UI/UX & Frontend Development*
 - Built a responsive restaurant interface in **HTML5 & CSS3** emphasizing visual hierarchy, accessible typography, and seamless mobile-to-desktop layouts.

@@ -21,7 +21,7 @@ I’m a New York City-based **B.S. in Software Engineering** student at **Wester
 
 ### 🛠️ What I'm Working On
 
-* **LetHan (Embedded Software & Mobile Developer):** Building smart features that connect the LetHan accessibility app to IoT devices like lamps and speakers. I work on **ESP8266** firmware in **Arduino IDE**, app-to-hardware integration in **Dart/Kotlin**, and the **UI/UX design** for the device controls.
+* **LetHan (Embedded Software & Mobile Developer):** Building smart features that connect the LetHan accessibility app to IoT devices. I work on **ESP8266** firmware in **Arduino IDE**, app-to-hardware integration in **Dart/Kotlin**, and the **UI/UX design** for the device controls.
 * **86 — Bartending & Hospitality Web App (In Development):** A web application featuring a responsive AI assistant powered by **Cloudflare Workers** and the **Gemini AI API**, along with interactive video playback and user profile customization.
 ---
 

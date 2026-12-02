@@ -15,10 +15,14 @@
 
 I’m a New York City-based **B.S. in Software Engineering** student at **Western Governors University** (Expected Oct 2027) and a technical startup co-founder. I combine user-centered **UI/UX design principles** with resilient full-stack and cross-platform mobile engineering.
 
-- 🚀 **Co-Founder & Core Features Developer at Lethan:** Architecting cross-platform client-side applications in **Dart & Kotlin** alongside **Python, Firebase, and AI voice cloning workflows**.
+- 🚀 **Embedded Software & Mobile Dev @ LetHan** | Building IoT smart features (ESP8266, Arduino IDE) & app UI/UX with Dart & Kotlin
 - 💡 **Co-Founder at Anaget:** Contributing to product strategy, technical architecture, and user experience workflows for early-stage software initiatives.
 - 🎯 **Seeking:** Software Engineering, Junior Developer, Forward Deployed Engineer, UI/UX Design, or IT Support roles and internships.
 
+### 🛠️ What I'm Working On
+
+* **LetHan (Embedded Software & Mobile Developer):** Building smart features that connect the LetHan accessibility app to IoT devices like lamps and speakers. I work on **ESP8266** firmware in **Arduino IDE**, app-to-hardware integration in **Dart/Kotlin**, and the **UI/UX design** for the device controls.
+* **86 — Bartending & Hospitality Web App (In Development):** A web application featuring a responsive AI assistant powered by **Cloudflare Workers** and the **Gemini AI API**, along with interactive video playback and user profile customization.
 ---
 
 ### 🛠️ Technical & Design Stack
@@ -50,12 +54,13 @@ I’m a New York City-based **B.S. in Software Engineering** student at **Wester
 
 ### 🚀 Featured Experience & Projects
 
-#### 📱 [**Lethan**](https://lethan-app.vercel.app/) — *Co-Founder & Core Features Developer*
-- Built responsive client-side applications and intuitive interfaces from scratch using **Dart** and **Kotlin**.
-- Engineered server connectivity, **Firebase** cloud synchronization (Auth, Firestore, Realtime DB), and **Python** AI voice cloning pipelines.
+#### 📱 [**Lethan**](https://lethan-app.vercel.app/) — *Embedded Software & Mobile Dev*
+- **IoT & Firmware:** Developing wireless device control using **ESP8266** and **Arduino IDE**.
+- **App Integration:** Implementing smart feature logic and device connectivity with **Dart** and **Kotlin**.
+- **UI/UX Design:** Designing intuitive, accessible interfaces for managing connected IoT hardware inside the LetHan app.
 
-#### 🛡️ [**Peace Ray Security Services**](https://www.peaceraysecurity.com/en) — *Corporate Web Deployment*
-- Designed, built, and deployed a responsive corporate web presence using **HTML5, CSS3, JavaScript, and Bootstrap**, translating client requirements into a polished production site.
+#### 🛡️ [**Peace Ray Security Services**](https://www.peaceraysecurity.com/en) — *Fullstack Web Deployment*
+- * **[Peace Ray Security Services](https://www.peaceraysecurity.com/en):** Developed and deployed a bilingual (English/Myanmar) corporate website on a custom domain using **HTML5**, **CSS3**, **Bootstrap**, **JavaScript**, and **Adobe CS6**.
 
 #### 🍽️ [**Restaurant Web Application**](https://github.com/MyoHeinT/Restaurant) — *UI/UX & Frontend Development*
 - Built a responsive restaurant interface in **HTML5 & CSS3** emphasizing visual hierarchy, accessible typography, and seamless mobile-to-desktop layouts.
